@@ -41,7 +41,7 @@ jobs:
       - name: Install cargo-deny
         uses: taiki-e/install-action@v2
         with:
-          tool: cargo-deny@0.18
+          tool: cargo-deny@0.22
 
       - name: Advisory + license audit
         # Ignored advisories and license allowlist are documented in deny.toml.
